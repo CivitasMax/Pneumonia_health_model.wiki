@@ -103,3 +103,18 @@ K.clear_session() is useful when you're creating multiple models in succession, 
 Edit 21/06/19: TensorFlow is lazy-evaluated by default. TensorFlow operations aren't evaluated immediately: creating a tensor or doing some operations to it creates nodes in a dataflow graph. The results are calculated by evaluating the relevant parts of the graph in one go when you call tf.Session.run() or tf.Tensor.eval(). This is so TensorFlow can build an execution plan that allocates operations that can be performed in parallel to different devices. It can also fold adjacent nodes together or remove redundant ones (e.g. if you concatenated two tensors and later split them apart again unchanged). For more details, see https://www.tensorflow.org/guide/graphs
 
 https://stackoverflow.com/questions/50895110/what-do-i-need-k-clear-session-and-del-model-for-keras-with-tensorflow-gpu
+
+**from keras.optimizers import SGD**
+`from keras.optimizers import SGD`
+
+**SGD**
+**Stochastic gradient descent optimizer.**
+Includes support for momentum, learning rate decay, and Nesterov momentum.
+
+Arguments
+
+learning_rate: float >= 0. Learning rate.
+momentum: float >= 0. Parameter that accelerates SGD in the relevant direction and dampens oscillations.
+nesterov: boolean. Whether to apply Nesterov momentum.
+
+https://keras.io/optimizers/
