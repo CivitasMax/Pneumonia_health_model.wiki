@@ -58,6 +58,8 @@ In this video, we cover the OS module with Python 3. The main purpose of the OS 
 The os module is a part of the standard library, or stdlib, within Python 3. This means that it comes with your Python installation, but you still must import it.
 https://pythonprogramming.net/python-3-os-module/
 
+**from keras.preprocessing.image import ImageDataGenerator**
+
 `**from keras.preprocessing.image import ImageDataGenerator**`
 Building powerful image classification models using very little data
 Sun 05 June 2016
