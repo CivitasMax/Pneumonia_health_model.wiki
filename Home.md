@@ -287,3 +287,4 @@ for layer in conv_base.layers:
     layer.trainable = False
 
 x = conv_base.output
+https://deepsense.ai/keras-vs-pytorch-avp-transfer-learning/
