@@ -37,6 +37,22 @@ https://riptutorial.com/matplotlib/example/16058/opening-images
 `import os`
 Sample code using os:
 
+All of the following code assumes you have os imported. Because it is not a built-in function, you must always import it. It is a part of the standard library, however, so you will not need to download or install it separately from your Python installation.
+
+`curDir = os.getcwd()`
+`print(curDir)`
+The above code will get your current working directory, hence "cwd."
+
+To make a new directory:
+
+`os.mkdir('newDir')`
+To change the name of, or rename, a directory:
+
+`os.rename('newDir','newDir2')`
+To remove a directory:
+
+`os.rmdir('newDir2')`
+
 In this video, we cover the OS module with Python 3. The main purpose of the OS module is to interact with your operating system. The primary use I find for it is to create folders, remove folders, move folders, and sometimes change the working directory. You can also access the names of files within a file path by doing listdir(). We do not cover that in this video, but that's an option.
 
 The os module is a part of the standard library, or stdlib, within Python 3. This means that it comes with your Python installation, but you still must import it.
