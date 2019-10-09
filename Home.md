@@ -298,3 +298,15 @@ Flattening a tensor means to remove all of the dimensions except for one. This i
 This is exactly what the Flatten layer do. The role of the Flatten layer in Keras is super simple: A flatten operation on a tensor reshapes the tensor to have the shape that is equal to the number of elements contained in tensor non including the batch dimension
 
 https://stackoverflow.com/questions/43237124/role-of-flatten-in-keras
+
+**x = Dense(256, activation='relu', kernel_initializer=initializers.he_normal(seed=None), kernel_regularizer=regularizers.l2(.0005))(x)**
+
+`x = Dense(256, activation='relu', kernel_initializer=initializers.he_normal(seed=None), kernel_regularizer=regularizers.l2(.0005))(x)`
+In Keras, what is a "dense" and a "dropout" layer? Dense Layer: A dense layer represents a matrix vector multiplication. (assuming your batch size is 1) The values in the matrix are the trainable parameters which get updated during backpropagation.
+
+
+Sujit Padhy, Knows a thing or two about Keras.
+Answered Dec 29, 2017
+A dense layer is just a regular layer of neurons in a neural network. Each neuron recieves input from all the neurons in the previous layer, thus densely connected. The layer has a weight matrix W, a bias vector b, and the activations of previous layer a. The following is te docstring of class Dense from the keras documentation:
+
+https://www.quora.com/In-Keras-what-is-a-dense-and-a-dropout-layer
