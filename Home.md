@@ -33,3 +33,11 @@ plt.imshow(img)
 plt.show()
 The resulting plot is Simple plot of the SO logo
 https://riptutorial.com/matplotlib/example/16058/opening-images
+
+`import os`
+Sample code using os:
+
+In this video, we cover the OS module with Python 3. The main purpose of the OS module is to interact with your operating system. The primary use I find for it is to create folders, remove folders, move folders, and sometimes change the working directory. You can also access the names of files within a file path by doing listdir(). We do not cover that in this video, but that's an option.
+
+The os module is a part of the standard library, or stdlib, within Python 3. This means that it comes with your Python installation, but you still must import it.
+https://pythonprogramming.net/python-3-os-module/
