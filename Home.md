@@ -288,3 +288,13 @@ for layer in conv_base.layers:
 
 x = conv_base.output
 https://deepsense.ai/keras-vs-pytorch-avp-transfer-learning/
+
+**x = Flatten()(x)**
+
+`x = Flatten()(x)`
+
+Flattening a tensor means to remove all of the dimensions except for one. This is exactly what the Flatten layer do.
+
+This is exactly what the Flatten layer do. The role of the Flatten layer in Keras is super simple: A flatten operation on a tensor reshapes the tensor to have the shape that is equal to the number of elements contained in tensor non including the batch dimension
+
+https://stackoverflow.com/questions/43237124/role-of-flatten-in-keras
