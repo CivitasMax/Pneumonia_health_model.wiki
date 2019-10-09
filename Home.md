@@ -139,3 +139,31 @@ This model and can be built both with 'channels_first' data format (channels, he
 
 The default input size for this model is 299x299.
 https://keras.io/applications/#inceptionv3
+
+**from keras.models import Sequential, Model, load_model**
+
+`from keras.models import Sequential, Model, load_model`
+How can I save a Keras model?
+Saving/loading whole models (architecture + weights + optimizer state)
+It is not recommended to use pickle or cPickle to save a Keras model.
+
+You can use model.save(filepath) to save a Keras model into a single HDF5 file which will contain:
+
+the architecture of the model, allowing to re-create the model
+the weights of the model
+the training configuration (loss, optimizer)
+the state of the optimizer, allowing to resume training exactly where you left off.
+You can then use keras.models.load_model(filepath) to reinstantiate your model. load_model will also take care of compiling the model using the saved training configuration (unless the model was never compiled in the first place).
+
+Example:
+
+from keras.models import load_model
+
+model.save('my_model.h5')  # creates a HDF5 file 'my_model.h5'
+del model  # deletes the existing model
+
+# returns a compiled model
+# identical to the previous one
+model = load_model('my_model.h5')
+Please also see How can I install HDF5 or h5py to save my models in Keras? for instructions on how to install h5py.
+https://keras.io/getting-started/faq/#handling-custom-layers-or-other-custom-objects-in-saved-models
