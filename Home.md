@@ -187,3 +187,47 @@ padding: One of "valid" or "same" (case-insensitive).
 data_format: A string, one of channels_last (default) or channels_first. The ordering of the dimensions in the inputs. channels_last corresponds to inputs with shape (batch, height, width, channels) while channels_first corresponds to inputs with shape (batch, channels, height, width). It defaults to the image_data_format value found in your Keras config file at ~/.keras/keras.json. If you never set it, then it will be "channels_last".
 
 https://keras.io/layers/pooling/
+
+**from keras import initializers, regularizers**
+
+`from keras import initializers, regularizers`
+
+Usage of initializers
+Initializations define the way to set the initial random weights of Keras layers.
+
+The keyword arguments used for passing initializers to layers will depend on the layer. Usually it is simply kernel_initializer and bias_initializer:
+
+model.add(Dense(64,
+                kernel_initializer='random_uniform',
+                bias_initializer='zeros'))
+Available initializers
+The following built-in initializers are available as part of the keras.initializers module:
+
+[source]
+
+Initializer
+keras.initializers.Initializer()
+Initializer base class: all initializers inherit from this class.
+
+https://keras.io/initializers/#initializer
+
+Regularizers allow to apply penalties on layer parameters or layer activity during optimization. These penalties are incorporated in the loss function that the network optimizes.
+
+The penalties are applied on a per-layer basis. The exact API will depend on the layer, but the layers Dense, Conv1D, Conv2D and Conv3D have a unified API.
+
+These layers expose 3 keyword arguments:
+
+kernel_regularizer: instance of keras.regularizers.Regularizer
+bias_regularizer: instance of keras.regularizers.Regularizer
+activity_regularizer: instance of keras.regularizers.Regularizer
+Example
+from keras import regularizers
+model.add(Dense(64, input_dim=64,
+                kernel_regularizer=regularizers.l2(0.01),
+                activity_regularizer=regularizers.l1(0.01)))
+Available penalties
+keras.regularizers.l1(0.)
+keras.regularizers.l2(0.)
+keras.regularizers.l1_l2(l1=0.01, l2=0.01)
+
+https://keras.io/regularizers/
