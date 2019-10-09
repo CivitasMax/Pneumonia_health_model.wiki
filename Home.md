@@ -162,8 +162,8 @@ from keras.models import load_model
 model.save('my_model.h5')  # creates a HDF5 file 'my_model.h5'
 del model  # deletes the existing model
 
-# returns a compiled model
-# identical to the previous one
+returns a compiled model
+identical to the previous one
 model = load_model('my_model.h5')
 Please also see How can I install HDF5 or h5py to save my models in Keras? for instructions on how to install h5py.
 https://keras.io/getting-started/faq/#handling-custom-layers-or-other-custom-objects-in-saved-models
