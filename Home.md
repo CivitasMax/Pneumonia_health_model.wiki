@@ -126,3 +126,16 @@ https://keras.io/optimizers/
 
 This module offers classes representing filesystem paths with semantics appropriate for different operating systems. Path classes are divided between pure paths, which provide purely computational operations without I/O, and concrete paths, which inherit from pure paths but also provide I/O operations.
 https://docs.python.org/3/library/pathlib.html
+
+**from keras.applications import InceptionV3**
+
+`from keras.applications import InceptionV3`
+
+InceptionV3
+keras.applications.inception_v3.InceptionV3(include_top=True, weights='imagenet', input_tensor=None, input_shape=None, pooling=None, classes=1000)
+Inception V3 model, with weights pre-trained on ImageNet.
+
+This model and can be built both with 'channels_first' data format (channels, height, width) or 'channels_last' data format (height, width, channels).
+
+The default input size for this model is 299x299.
+https://keras.io/applications/#inceptionv3
