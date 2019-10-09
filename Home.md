@@ -167,3 +167,21 @@ identical to the previous one
 model = load_model('my_model.h5')
 Please also see How can I install HDF5 or h5py to save my models in Keras? for instructions on how to install h5py.
 https://keras.io/getting-started/faq/#handling-custom-layers-or-other-custom-objects-in-saved-models
+
+**MaxPooling2D**
+
+**from keras.layers import Dense, Dropout, Flatten, AveragePooling2D**
+
+`from keras.layers import Dense, Dropout, Flatten, AveragePooling2D`
+https://www.programcreek.com/python/example/89711/keras.layers.AveragePooling2D
+
+MaxPooling2D
+keras.layers.MaxPooling2D(pool_size=(2, 2), strides=None, padding='valid', data_format=None)
+Max pooling operation for spatial data.
+
+Arguments
+
+pool_size: integer or tuple of 2 integers, factors by which to downscale (vertical, horizontal). (2, 2) will halve the input in both spatial dimension. If only one integer is specified, the same window length will be used for both dimensions.
+strides: Integer, tuple of 2 integers, or None. Strides values. If None, it will default to pool_size.
+padding: One of "valid" or "same" (case-insensitive).
+data_format: A string, one of channels_last (default) or channels_first. The ordering of the dimensions in the inputs. channels_last corresponds to inputs with shape (batch, height, width, channels) while channels_first corresponds to inputs with shape (batch, channels, height, width). It defaults to the image_data_format value found in your Keras config file at ~/.keras/keras.json. If you never set it, then it will be "channels_last".
