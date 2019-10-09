@@ -1,7 +1,7 @@
 Welcome to the Pneumonia_health_model wiki!
 
-import matplotlib.pyplot as plt 
-import matplotlib.image as mpimg
+`import matplotlib.pyplot as plt `
+`import matplotlib.image as mpimg`
 
 There are several plotting packages available for Python, the most commonly used one being matplotlib
   
@@ -15,8 +15,9 @@ Example
 #
 Matplotlib includes the image module for image manipulation
 
-import matplotlib.image as mpimg
-import matplotlib.pyplot as plt
+`import matplotlib.image as mpimg`
+`import matplotlib.pyplot as plt`
+
 Images are read from file (.png only) with the imread function:
 
 img = mpimg.imread('my_image.png')
