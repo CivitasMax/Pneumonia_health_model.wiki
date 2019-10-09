@@ -34,6 +34,13 @@ plt.show()
 The resulting plot is Simple plot of the SO logo
 https://riptutorial.com/matplotlib/example/16058/opening-images
 
+Intro to Data Analysis / Visualization with Python, Matplotlib and Pandas | Matplotlib Tutorial
+https://www.youtube.com/watch?v=a9UrKTVEeZA
+Python data analysis / data science tutorial.
+
+For more videos like this, course here: https://www.csdojo.io/moredata
+Sample data and sample code: https://www.csdojo.io/data
+
 `import os`
 Sample code using os:
 
