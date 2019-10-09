@@ -9,8 +9,8 @@ pyplot is matplotlib's plotting framework. That specific import line merely impo
 
 [import matplotlib.pyplot as plt ](https://matplotlib.org/tutorials/introductory/pyplot.html)
 
-### matplotlib
-### Opening images
+**# matplotlib**
+**# Opening images**
 Example
 #
 Matplotlib includes the image module for image manipulation
