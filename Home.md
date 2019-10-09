@@ -266,3 +266,24 @@ References
 
 Dropout: A Simple Way to Prevent Neural Networks from Overfitting
 https://keras.io/layers/core/
+
+**x = conv_base.output**
+
+`x = conv_base.output`
+
+3. Create the network
+The next step is to import a pre-trained ResNet-50 model, which is a breeze in both cases. We freeze all the ResNet-50’s convolutional layers, and only train the last two fully connected (dense) layers. As our classification task has only 2 classes (compared to 1000 classes of ImageNet), we need to adjust the last layer.
+
+Here we:
+
+load pre-trained network, cut off its head and freeze its weights,
+add custom dense layers (we pick 128 neurons for the hidden layer),
+set the optimizer and loss function.
+KERAS
+conv_base = ResNet50(include_top=False,
+                     weights='imagenet')
+
+for layer in conv_base.layers:
+    layer.trainable = False
+
+x = conv_base.output
