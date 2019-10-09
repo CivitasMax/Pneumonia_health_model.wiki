@@ -265,3 +265,4 @@ seed: A Python integer to use as random seed.
 References
 
 Dropout: A Simple Way to Prevent Neural Networks from Overfitting
+https://keras.io/layers/core/
