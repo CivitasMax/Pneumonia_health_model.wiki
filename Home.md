@@ -231,3 +231,20 @@ keras.regularizers.l2(0.)
 keras.regularizers.l1_l2(l1=0.01, l2=0.01)
 
 https://keras.io/regularizers/
+
+**conv_base.trainable = False**
+
+`conv_base.trainable = False`
+In Keras, you freeze a network by setting its trainable attribute to False:
+
+>>> print('This is the number of trainable weights '
+         'before freezing the conv base:', len(model.trainable_weights))
+This is the number of trainable weights before freezing the conv base: 30
+>>> conv_base.trainable = False
+>>> print('This is the number of trainable weights '
+          'after freezing the conv base:', len(model.trainable_weights))
+This is the number of trainable weights after freezing the conv base: 4
+
+https://livebook.manning.com/book/deep-learning-with-python/chapter-5/206
+
+
