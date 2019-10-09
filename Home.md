@@ -41,6 +41,9 @@ Python data analysis / data science tutorial.
 For more videos like this, course here: https://www.csdojo.io/moredata
 Sample data and sample code: https://www.csdojo.io/data
 
+Image Data Manipulation in Python and Jupyter
+https://www.youtube.com/watch?v=yM229XVkdOA
+
 `import os`
 Sample code using os:
 
