@@ -57,3 +57,36 @@ In this video, we cover the OS module with Python 3. The main purpose of the OS 
 
 The os module is a part of the standard library, or stdlib, within Python 3. This means that it comes with your Python installation, but you still must import it.
 https://pythonprogramming.net/python-3-os-module/
+
+Building powerful image classification models using very little data
+Sun 05 June 2016
+By Francois Chollet
+In Tutorials.
+
+In this tutorial, we will present a few simple yet effective methods that you can use to build a powerful image classifier, using only very few training examples --just a few hundred or thousand pictures from each class you want to be able to recognize.
+
+We will go over the following options:
+
+training a small network from scratch (as a baseline)
+using the bottleneck features of a pre-trained network
+fine-tuning the top layers of a pre-trained network
+This will lead us to cover the following Keras features:
+
+fit_generator for training Keras a model using Python data generators
+ImageDataGenerator for real-time data augmentation
+layer freezing and model fine-tuning
+...and more.
+
+from keras.preprocessing.image import ImageDataGenerator
+
+`datagen = ImageDataGenerator(`
+        `rotation_range=40,`
+        `width_shift_range=0.2,`
+        `height_shift_range=0.2,`
+        `rescale=1./255,`
+        `shear_range=0.2,`
+        `zoom_range=0.2,`
+        `horizontal_flip=True,`
+        `fill_mode='nearest')`
+
+https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
